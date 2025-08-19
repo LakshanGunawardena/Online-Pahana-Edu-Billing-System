@@ -68,7 +68,8 @@
             <a href="help">Help</a> | 
             <a href="logout">Logout</a>
         </nav>
-        <p class="welcome-text">Welcome, <%= session.getAttribute("user") %>!</p>
+        <p class="welcome-text">Welcome!, <%= session.getAttribute("user") %>!</p>
     </div>
 </body>
 </html>
+
